@@ -1,0 +1,1 @@
+The project aims to simplify writing ASM code in Visual Studio Code by using a plugin that provides the user with convenient tools for developing and maintaining code.
