@@ -1,1 +1,1 @@
-S
+This section explains the internal structure of syntax highlighting.
